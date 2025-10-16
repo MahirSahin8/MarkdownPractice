@@ -1,0 +1,31 @@
+# Laptop
+
+A [laptop](https://en.wikipedia.org/wiki/Laptop) is a small, portable personal computer with a screen and an alphanumeric keyboard. They are designed for mobility and can operate on battery power or through an electrical outlet.
+
+Laptops are typically used in various environments such as work, education, and personal use. They combine the features of a desktop computer with portability.
+
+## Types of Laptops
+
+Gaming laptops are built for performance, with high-end graphics cards and advanced cooling systems. They can handle demanding games and multimedia editing.
+
+Business laptops focus on reliability and security, often coming with lightweight designs and long battery life.
+
+Ultrabooks are thin and light laptops designed for portability while still offering good performance and power efficiency.
+
+## Laptop Hardware
+
+Laptops contain the same basic hardware components as desktop computers but are optimized for size and power efficiency. They typically use smaller and less power-hungry components.
+
+Main laptop hardware includes:
+
+1. Processor ([CPU](https://en.wikipedia.org/wiki/Central_processing_unit))
+2. Memory ([RAM](https://en.wikipedia.org/wiki/Random-access_memory))
+3. Storage drive
+4. Display
+5. Keyboard
+
+## Top Laptop Manufacturers
+
+- Lenovo
+- HP
+- Dell
